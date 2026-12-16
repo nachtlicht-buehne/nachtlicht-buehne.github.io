@@ -13,7 +13,3 @@ Meteore, auch Sternschnuppen genannt, sind Staubteilchen die in der Hochatmosph�
 
 Die Feuerkugel-App war von Oktober 2021 bis Ende 2025 online. Im Jahr 2022 meldeten Bürger:innen über 1200 visuelle Beobachtungen heller Meteore (Feuerkugeln) zu  etwa 300 Feuerkugeln.
 
-### Mitmachen
-Wir treffen uns regelmäßig zur Zusammenarbeit. Wenn du dich über unsere Aktivitäten informieren möchtest, abonniere unsere [Mailingliste](https://www.listserv.dfn.de/sympa/subscribe/nachtlicht-buehne-meteor).
-
-Wir freuen uns über dein Feedback!
